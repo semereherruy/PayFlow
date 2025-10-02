@@ -127,7 +127,3 @@ The project supports both live Chapa API calls and test mode with mocked respons
 3. Make your changes
 4. Test thoroughly
 5. Submit a pull request
-
-## License
-
-ISC License
